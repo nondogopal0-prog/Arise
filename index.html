@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>ARISE Solo Leveling</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<div class="app">
+
+<!-- ARISE Title -->
+<h1 class="title">
+<span class="arise-letter">A</span>
+<span class="arise-letter">R</span>
+<span class="arise-letter">I</span>
+<span class="arise-letter">S</span>
+<span class="arise-letter">E</span>
+</h1>
+
+<p class="subtitle">Complete Quests, Gain XP, Level Up!</p>
+
+<div class="top">
+
+<div class="level">
+LVL <span id="level">0</span>
+<span id="rank"></span>
+</div>
+
+</div>
+
+<div class="xpSection">
+
+<div class="barLabel">XP</div>
+
+<div class="xpbar">
+
+<div id="xpfill"></div>
+
+<span id="xptext">0 / 100 XP</span>
+
+</div>
+
+</div>
+
+<div class="xpSection">
+
+<div class="barLabel">LEVEL PROGRESS</div>
+
+<div class="lvlbar">
+
+<div id="lvlfill"></div>
+
+</div>
+
+</div>
+
+<input id="name" placeholder="ENTER NAME">
+
+<div class="panel floatingPanel">
+
+<h2>PERSONAL DAILY QUESTS</h2>
+
+<div class="quest">
+<input class="questInput" placeholder="Quest 1">
+<input type="checkbox" class="check">
+</div>
+
+<div class="quest">
+<input class="questInput" placeholder="Quest 2">
+<input type="checkbox" class="check">
+</div>
+
+<div class="quest">
+<input class="questInput" placeholder="Quest 3">
+<input type="checkbox" class="check">
+</div>
+
+<div class="quest">
+<input class="questInput" placeholder="Quest 4">
+<input type="checkbox" class="check">
+</div>
+
+<div class="quest">
+<input class="questInput" placeholder="Quest 5">
+<input type="checkbox" class="check">
+</div>
+
+</div>
+
+<div class="panel floatingPanel">
+
+<h2>DAILY HABIT SCORE</h2>
+
+<canvas id="graph"></canvas>
+
+</div>
+
+<div id="penaltyBox">
+
+❌ -10 XP if any daily quest incomplete!
+
+</div>
+
+</div>
+
+<div id="particles"></div>
+
+<div id="levelFlash"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
